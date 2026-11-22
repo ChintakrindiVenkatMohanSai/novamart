@@ -1,0 +1,261 @@
+
+.customers-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.customers-heading h2 {
+  font-size: 23px;
+  margin-bottom: 6px;
+}
+
+.customers-heading p,
+.customers-toolbar p {
+  color: #888;
+  font-size: 13px;
+}
+
+.customer-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.customer-stat-card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 13px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.customer-stat-card > svg {
+  color: #6558e8;
+}
+
+.customer-stat-card p {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.customer-stat-card h3 {
+  font-size: 23px;
+  overflow-wrap: anywhere;
+}
+
+.customers-table-card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.customers-toolbar {
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.customers-toolbar h3 {
+  margin-bottom: 6px;
+}
+
+.customers-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #f7f7fb;
+  padding: 11px 13px;
+  border-radius: 8px;
+  width: 260px;
+}
+
+.customers-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 13px;
+}
+
+.customers-table-wrapper {
+  overflow-x: auto;
+}
+
+.customers-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.customers-table th {
+  background: #f8f8fc;
+  color: #777;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 15px;
+  white-space: nowrap;
+}
+
+.customers-table td {
+  padding: 15px;
+  border-top: 1px solid #f0f0f0;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.customer-identity {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.customer-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #eeecff;
+  color: #6558e8;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.customer-identity strong,
+.customer-identity small {
+  display: block;
+}
+
+.customer-identity small {
+  color: #888;
+  margin-top: 5px;
+}
+
+.customer-view-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 7px;
+  background: #eeecff;
+  color: #6558e8;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.customers-message {
+  padding: 45px 20px;
+  text-align: center;
+  color: #888;
+}
+
+.customers-message.error {
+  color: #dc2626;
+}
+
+.customer-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.5);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.customer-modal {
+  background: white;
+  width: 100%;
+  max-width: 600px;
+  max-height: 85vh;
+  overflow-y: auto;
+  border-radius: 14px;
+  padding: 25px;
+}
+
+.customer-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.customer-modal-header p {
+  color: #888;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.customer-close-button {
+  border: none;
+  background: #f3f3f6;
+  padding: 8px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.customer-details {
+  display: grid;
+  gap: 13px;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.customer-details p {
+  overflow-wrap: anywhere;
+}
+
+.customer-modal h4 {
+  margin-bottom: 12px;
+}
+
+.customer-history {
+  display: grid;
+  gap: 10px;
+}
+
+.customer-history-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 13px;
+  background: #f8f8fc;
+  border-radius: 8px;
+}
+
+.customer-history-item div:last-child {
+  text-align: right;
+}
+
+.customer-history-item strong,
+.customer-history-item small {
+  display: block;
+}
+
+.customer-history-item small {
+  color: #888;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+@media (max-width: 850px) {
+  .customer-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .customers-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .customers-search {
+    width: 100%;
+  }
+}
